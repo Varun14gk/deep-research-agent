@@ -1,0 +1,30 @@
+# all project dependencies 
+# LangGraph and LangChain 
+langgraph>=0.2.0 
+langchain>=0.3.0 
+langchain-core>=0.3.0 
+langchain-community>=0.3.0 
+
+# LLM providers 
+langchain-groq 
+langchain-openai 
+langchain-anthropic 
+langchain-google-genai 
+langchain-ollama 
+
+# Web search 
+tavily-python 
+
+# API 
+fastapi 
+uvicorn[standard] 
+
+# Utilities 
+python-dotenv 
+pydantic>=2.0 
+pydantic-settings 
+markdown 
+
+# Testing 
+pytest 
+pytest-asyncio 

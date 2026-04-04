@@ -1,5 +1,5 @@
 # writes final structured markdown report 
-from langchain.prompts import ChatPromptTemplate 
+from langchain_core.prompts import ChatPromptTemplate
 from core.llm_factory import get_llm 
 from agents.state import ResearchState 
 from config.settings import get_settings 
